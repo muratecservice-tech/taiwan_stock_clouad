@@ -1,0 +1,51 @@
+{
+  "version": "1.9.16",
+  "source": "TWSE RWD MI_INDEX (free official, no API key) + latest.json",
+  "parts": [
+    {
+      "file": "daily/2026-12-03.jsonl.gz",
+      "date": "2026-12-03",
+      "rows": 1101,
+      "sha1": "977cb57918a9b6da84d81a3d78d88970cf3f7553",
+      "updated_at": "2026-12-10T06:39:45+00:00"
+    },
+    {
+      "file": "daily/2026-12-04.jsonl.gz",
+      "date": "2026-12-04",
+      "rows": 1099,
+      "sha1": "487fee5e41002af964825382f80d200854dc6a8c",
+      "updated_at": "2026-12-10T06:39:45+00:00"
+    },
+    {
+      "file": "daily/2026-12-07.jsonl.gz",
+      "date": "2026-12-07",
+      "rows": 1101,
+      "sha1": "f5430385a058a5dedbb47348158ceee661d48622",
+      "updated_at": "2026-12-10T06:39:45+00:00"
+    },
+    {
+      "file": "daily/2026-12-08.jsonl.gz",
+      "date": "2026-12-08",
+      "rows": 1099,
+      "sha1": "f00921095547ce18b03e0adfde05eb281eb7ef88",
+      "updated_at": "2026-12-10T06:39:45+00:00"
+    },
+    {
+      "file": "daily/2026-12-09.jsonl.gz",
+      "date": "2026-12-09",
+      "rows": 1098,
+      "sha1": "264ba04f08c102ae359c6f0d9c6ebbbb51a1adaf",
+      "updated_at": "2026-12-10T06:39:45+00:00"
+    },
+    {
+      "file": "daily/2026-12-10.jsonl.gz",
+      "date": "2026-12-10",
+      "rows": 1098,
+      "sha1": "5db4a061629e5ea68ac13d01c4be218977b6577c",
+      "updated_at": "2026-12-10T06:39:45+00:00"
+    }
+  ],
+  "non_trading_dates": [],
+  "checked_through": "2026-12-10",
+  "unresolved_dates": []
+}
