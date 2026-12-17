@@ -71,9 +71,16 @@
       "rows": 1103,
       "sha1": "313b66613a126b6c0e81799618fb355f843741ae",
       "updated_at": "2026-12-16T09:23:01+00:00"
+    },
+    {
+      "file": "daily/2026-12-17.jsonl.gz",
+      "date": "2026-12-17",
+      "rows": 1102,
+      "sha1": "db83eab5c61cc914f54215274f69c78b8fc4db79",
+      "updated_at": "2026-12-17T06:59:51+00:00"
     }
   ],
   "non_trading_dates": [],
-  "checked_through": "2026-12-16",
+  "checked_through": "2026-12-17",
   "unresolved_dates": []
 }
